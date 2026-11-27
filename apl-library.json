@@ -1,0 +1,24 @@
+{
+  "name": "weblibs",
+  "version": "1.0.0",
+  "title": "مكتبة weblibs للغة APL",
+  "description": "كلمات عربية للغة APL تلف aiohttp, googleapiclient, markdown, markdown_it, mdurl, pygments, tornado.",
+  "entry": "weblibs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiohttp",
+    "googleapiclient",
+    "markdown",
+    "markdown_it",
+    "mdurl",
+    "pygments",
+    "tornado"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "weblibs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-weblibs"
+}
