@@ -1083,8 +1083,8 @@ WEBL_PROPS = {
 }
 
 WEBL_CONSTS = {
-    "C": "pygments.unistring.Cs",
-    "HTML_R": "markdown.extensions.smarty.HTML_RE",
+    "رمز_C": "pygments.unistring.Cs",
+    "رمز_HTML_R": "markdown.extensions.smarty.HTML_RE",
     "HTML_صارم_R": "markdown.extensions.smarty.HTML_STRICT_RE",
     "HTML_عنصر_نائب": "markdown.util.HTML_PLACEHOLDER",
     "HTTP_أداة_أي_نص": "tornado.httputil.AnyStr",
