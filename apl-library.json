@@ -8,9 +8,9 @@
   "python": ">=3.9",
   "requires": [
     "aiohttp",
-    "googleapiclient",
-    "markdown",
-    "markdown_it",
+    "google-api-python-client",
+    "Markdown",
+    "markdown-it-py",
     "mdurl",
     "pygments",
     "tornado"

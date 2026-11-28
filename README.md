@@ -19,7 +19,7 @@
 المكتبة بتلف حزمة Python اسمها aiohttp، googleapiclient، markdown، markdown_it، mdurl، pygments، tornado، فلازم تكون متسطبة:
 
 ```
-pip install aiohttp googleapiclient markdown markdown_it mdurl pygments tornado
+pip install aiohttp google-api-python-client Markdown markdown-it-py mdurl pygments tornado
 ```
 
 ## الكلمات اللي بتضيفها
