@@ -1,3 +1,5 @@
+Last updated: 2026-11-30
+
 # مكتبة weblibs للغة APL
 
 كلمات عربية للغة APL تلف aiohttp, googleapiclient, markdown, markdown_it, mdurl, pygments, tornado.
